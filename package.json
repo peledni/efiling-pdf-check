@@ -1,0 +1,48 @@
+{
+  "name": "efiling-pdf-check",
+  "version": "1.0.0",
+  "description": "CLI that checks court e-filing PDFs for PACER and state size, encryption, flattening, font and PDF/A rules",
+  "type": "module",
+  "bin": {
+    "efiling-pdf-check": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "tsc -p tsconfig.test.json && node --test .test-build/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/peledni/efiling-pdf-check.git"
+  },
+  "homepage": "https://efiling.greencandle.ai",
+  "bugs": {
+    "url": "https://github.com/peledni/efiling-pdf-check/issues"
+  },
+  "keywords": [
+    "pdf",
+    "efiling",
+    "pacer",
+    "cm-ecf",
+    "legal-tech",
+    "pdf-a",
+    "court-filing",
+    "compliance",
+    "pdf-validator",
+    "cli"
+  ],
+  "author": "Nir Peled",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "typescript": "^5.9.3"
+  }
+}
